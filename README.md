@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cover.png" width="100%" alt="Wassim — Beyond the Interface. Web design, vibe coding and app development." />
+  <img src="assets/cover.gif" width="100%" alt="Wassim — Build with feeling. Web design, vibe coding and app development." />
   <br/>
   <sub>✦ &nbsp; DESIGN FIRST &nbsp; / &nbsp; CREATE FREELY &nbsp; / &nbsp; KEEP EXPLORING &nbsp; ✦</sub>
 </div>
@@ -22,7 +22,7 @@ I care about thoughtful motion, clean layouts and the little details that make s
 
 </td>
 <td width="46%" align="center" valign="middle">
-<img src="https://media.giphy.com/media/gFPxNhzEWdFCCRAqf0/giphy.gif" width="100%" alt="Animated anime city at night" />
+<img src="assets/anime-rain.gif" width="100%" alt="Monochrome animated anime city in the rain" />
 <br/><sub>夜 / AFTER HOURS</sub>
 </td>
 </tr>
@@ -31,7 +31,17 @@ I care about thoughtful motion, clean layouts and the little details that make s
 ## CH. 02 — Creative toolkit
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tauri,git,github,vscode,unreal&theme=dark&perline=10" alt="HTML, CSS, JavaScript, React, Vite, Tauri, Git, GitHub, VS Code, Unreal Engine" />
+  <img src="https://img.shields.io/badge/HTML-161616?style=for-the-badge&logoColor=FFFFFF&logo=html5" alt="HTML" />
+  <img src="https://img.shields.io/badge/CSS-161616?style=for-the-badge&logoColor=FFFFFF&logo=css" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-161616?style=for-the-badge&logoColor=FFFFFF&logo=javascript" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-161616?style=for-the-badge&logoColor=FFFFFF&logo=react" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-161616?style=for-the-badge&logoColor=FFFFFF&logo=vite" alt="Vite" />
+  <br/>
+  <img src="https://img.shields.io/badge/Tauri-161616?style=for-the-badge&logoColor=FFFFFF&logo=tauri" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Git-161616?style=for-the-badge&logoColor=FFFFFF&logo=git" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161616?style=for-the-badge&logoColor=FFFFFF&logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-161616?style=for-the-badge&logoColor=FFFFFF" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Unreal_Engine-161616?style=for-the-badge&logoColor=FFFFFF&logo=unrealengine" alt="Unreal Engine" />
 </div>
 
 | Discipline | Tools & interests |
@@ -105,12 +115,9 @@ A personal game-development experiment exploring world-building and interactive 
 
 ## CH. 05 — The development loop
 
-<table>
-<tr>
-<td width="44%" align="center" valign="middle">
-<img src="https://media.giphy.com/media/s3TddP90zveZnhfeM9/giphy.gif" width="100%" alt="Animated anime keyboard typing" />
-</td>
-<td width="56%" valign="middle">
+<div align="center">
+  <img src="assets/process.gif" width="100%" alt="Animated creative development workflow" />
+</div>
 
 ```text
 01  Imagine the experience
@@ -123,10 +130,6 @@ A personal game-development experiment exploring world-building and interactive 
 
 **Current quest:** create better web experiences and explore Tauri desktop development.
 
-</td>
-</tr>
-</table>
-
 ## CH. 06 — Next chapter
 
 - [ ] Build and package a Tauri desktop application
@@ -136,11 +139,10 @@ A personal game-development experiment exploring world-building and interactive 
 
 <div align="center">
 <br/>
-<img src="https://media.giphy.com/media/ZyFCksxxD9tmLYfGJo/giphy.gif" width="65%" alt="Animated anime rain scene" />
-<br/><br/>
-<b>THE STORY IS STILL BEING WRITTEN.</b>
+
+<b>STILL BUILDING. STILL EVOLVING.</b>
 <br/>
 <sub>Thanks for visiting my creative space.</sub>
 <br/><br/>
-<sub>Anime GIF sources: <a href="https://giphy.com/gifs/animatr-anime-animeaesthetic-whisperofheart-gFPxNhzEWdFCCRAqf0">city</a> · <a href="https://giphy.com/gifs/keyboard-jinki-rudo-s3TddP90zveZnhfeM9">keyboard</a> · <a href="https://giphy.com/gifs/animatr-rain-anime-aesthetic-ZyFCksxxD9tmLYfGJo">rain</a>. Artwork belongs to its respective creators.</sub>
+<sub>Original profile artwork and local anime-inspired animation. Custom titles are for creative expression.</sub>
 </div>
