@@ -117,7 +117,7 @@ A personal game-development experiment exploring world-building and interactive 
 
 <div align="center">
   <img src="assets/process.gif" width="100%" alt="Animated creative development workflow" />
-</div>
+</div align="center">
 
 ```text
 01  Imagine the experience
